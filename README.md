@@ -9,5 +9,6 @@
 - [সফরের দোয়া (Journey)](journey.md)
 - [রোজা (Roja)](roja.md)
 - [জানাযা ও অসুস্থতার দোয়া (Janaza & Illness)](janaja.md)
+- [সূরা আল-হুমাযাহ (Surah Al-Humazah)](Humazah.md)
 - [কুরআনিক শব্দার্থ (Quranic Words)](QuranicWords.md)
 - [আরবি বর্ণমালা (Alphabet)](Alphabet.md)
