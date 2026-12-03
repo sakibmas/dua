@@ -2,6 +2,7 @@
 
 - [কালিমা (Kalima)](Kalima.md)
 - [ইস্তিগফার (Istighfar)](Istighfar.md)
+- [ইলম বা জ্ঞানের দোয়া (Duas for Knowledge)](Ilm.md)
 - [নামাজ (Prayer — Tashahhud, Durood, Al-Baqarah 2:201)](prayer.md)
 - [আযান ও ইকামত (Adhan & Iqamah)](Adhan.md)
 - [ওমরাহ (Umrah)](Umrah.md)
